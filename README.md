@@ -1,2 +1,3 @@
 # questliz
-Tarek stinkt.
+Start der App: 
+streamlit run habittracker.py
